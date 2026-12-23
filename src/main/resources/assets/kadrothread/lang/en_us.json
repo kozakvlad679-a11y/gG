@@ -1,0 +1,4 @@
+{
+  "modmenu.nameTranslation.kadrothread": "KadroThread",
+  "modmenu.descriptionTranslation.kadrothread": "Multithreaded optimization engine for dimensions, entities, pathfinding, and chunk I/O on Minecraft 26.3 Fabric."
+}

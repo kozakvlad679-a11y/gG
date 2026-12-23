@@ -1,0 +1,14 @@
+# Рекомендуемые JVM-флаги для KadroThread (Minecraft 26.3, Java 25)
+# Профиль: Generational ZGC (минимальные паузы STW для высокого TPS)
+-Xms6G
+-Xmx6G
+-XX:+UseZGC
+-XX:+ZGenerational
+-XX:+AlwaysPreTouch
+-XX:+DisableExplicitGC
+-XX:+UnlockExperimentalVMOptions
+-XX:ParallelGCThreads=4
+-XX:ConcGCThreads=2
+-XX:+UseStringDeduplication
+-Dkadrothread.threads=4
+-Dkadrothread.barrier=ADAPTIVE_YIELD

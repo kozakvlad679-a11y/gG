@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.kadrothread.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "plugin": "dev.kadrothread.core.KadroThreadMixinPlugin",
+  "mixins": [
+    "MinecraftServerMixin",
+    "ServerLevelEntityMixin",
+    "ServerChunkCacheMixin",
+    "ChunkStorageIoMixin",
+    "RandomTickOptimizerMixin",
+    "PathNavigationMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
